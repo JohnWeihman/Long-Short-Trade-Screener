@@ -1,23 +1,23 @@
 {
- "published_at": "2026-12-11 00:07:16 UTC",
- "as_of": "2026-12-11",
- "passing_pairs": 14,
+ "published_at": "2026-12-12 00:00:58 UTC",
+ "as_of": "2026-12-12",
+ "passing_pairs": 13,
  "tables": {
   "companies": 27,
   "deals": 27,
-  "documents": 95,
+  "documents": 90,
   "fundamentals": 27,
-  "memos": 14,
+  "memos": 13,
   "metric_ranks": 286,
   "metrics": 27,
-  "metrics_quarterly": 4295,
-  "model_runs": 23,
-  "pair_spreads": 10584,
+  "metrics_quarterly": 4302,
+  "model_runs": 24,
+  "pair_spreads": 9828,
   "pairs": 62,
   "peer_groups": 27,
-  "pipeline_runs": 21,
+  "pipeline_runs": 22,
   "scores": 27,
-  "validation": 188
+  "validation": 187
  },
  "model_cache_entries": 0
 }
