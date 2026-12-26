@@ -1,6 +1,6 @@
 {
- "published_at": "2026-12-25 02:58:43 UTC",
- "as_of": "2026-12-25",
+ "published_at": "2026-12-26 02:51:34 UTC",
+ "as_of": "2026-12-26",
  "passing_pairs": 15,
  "tables": {
   "companies": 27,
@@ -11,11 +11,11 @@
   "metric_ranks": 286,
   "metrics": 27,
   "metrics_quarterly": 4288,
-  "model_runs": 33,
+  "model_runs": 34,
   "pair_spreads": 11340,
   "pairs": 62,
   "peer_groups": 27,
-  "pipeline_runs": 31,
+  "pipeline_runs": 32,
   "scores": 27,
   "validation": 186
  },
