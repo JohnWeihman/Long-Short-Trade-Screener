@@ -1,6 +1,6 @@
 {
- "published_at": "2027-01-01 03:39:10 UTC",
- "as_of": "2027-01-01",
+ "published_at": "2027-01-02 03:14:02 UTC",
+ "as_of": "2027-01-02",
  "passing_pairs": 16,
  "tables": {
   "companies": 27,
@@ -11,11 +11,11 @@
   "metric_ranks": 286,
   "metrics": 27,
   "metrics_quarterly": 4288,
-  "model_runs": 38,
+  "model_runs": 39,
   "pair_spreads": 12096,
   "pairs": 62,
   "peer_groups": 27,
-  "pipeline_runs": 36,
+  "pipeline_runs": 37,
   "scores": 27,
   "validation": 186
  },
